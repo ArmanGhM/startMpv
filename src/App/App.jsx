@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import Routes from "./Routes";
 import { RouterProvider } from "react-router-dom";
-import { ThemeDark } from "../context/public/themeDark";
+import { ThemeDark } from "../context/public/ThemeDark";
 
 function AppContent() {
   const { i18n } = useTranslation();
