@@ -1,6 +1,6 @@
 import { BiMoon } from "react-icons/bi";
 import { FaSun } from "react-icons/fa";
-import { useTheme } from "../../context/public/themeDark";
+import { useTheme } from "../../context/public/ThemeDark";
 
 export default function BtnDarkModes() {
   const [theme, setTheme] = useTheme();
