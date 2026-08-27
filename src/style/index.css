@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import "vazirmatn/Vazirmatn-font-face.css";
+@custom-variant dark (&:where(.dark, .dark *));
+@font-face {
+  src: url("../assets/font/webfonts/Vazirmatn-Bold.woff2") format("woff2");
+  font-family: "Vazirmatn-Bold";
+}
+* {
+  font-family: Vazirmatn-Bold;
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-float {
+  animation: float ease-in-out infinite;
+}
+.animate-gradient {
+  animation: gradient 3s ease infinite;
+}
+.animate-fade-in {
+  animation: fade-in 0.8s ease-out forwards;
+}
+.animate-fade-in-delay {
+  animation: fade-in 0.8s ease-out 0.2s forwards;
+  opacity: 0;
+}
+.animate-fade-in-delay-2 {
+  animation: fade-in 0.8s ease-out 0.4s forwards;
+  opacity: 0;
+}
