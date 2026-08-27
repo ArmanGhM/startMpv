@@ -2,9 +2,7 @@ import React from "react";
 import { Outlet, ScrollRestoration } from "react-router-dom";
 import IndexNav from "./components/Navbar/IndexNav";
 import IndexFooter from "./components/Footer/IndexFooter";
-import UseContent from "../../hooks/UseContent";
 export default function LayoutPublic() {
-  const { num, increment, decrement, reset } = UseContent(10);
   return (
     <>
       {/* Header / Nav */}
@@ -25,14 +23,6 @@ export default function LayoutPublic() {
       {/* Main Content */}
       <main className="w-full min-h-screen bg-white dark:bg-black text-black dark:text-white transition-colors duration-300">
         <div className="h-10 w-full  "></div>
-        <div className=" w-full h-125 bg-amber-800 flex items-center justify-center ">
-          <div>
-            <p className="text-4xl ">{num}</p>
-            <button onClick={increment}>+</button>
-            <button onClick={decrement}>-</button>
-            <button onClick={reset}>صفر</button>
-          </div>
-        </div>
         <Outlet />
       </main>
 
